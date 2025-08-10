@@ -1,0 +1,3 @@
+class MngVolunteerMainModel {
+  String shelterId = '';
+}
